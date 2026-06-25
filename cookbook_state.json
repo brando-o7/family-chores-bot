@@ -1,0 +1,29 @@
+{
+  "tasks": [],
+  "presets": [],
+  "env": {
+    "env": "none",
+    "envPath": "",
+    "gpus": "",
+    "remoteHost": "",
+    "servers": [
+      {
+        "name": "Local",
+        "host": "",
+        "port": "",
+        "env": "none",
+        "envPath": "",
+        "modelDirs": [
+          "~/.cache/huggingface/hub"
+        ],
+        "modelDir": "~/.cache/huggingface/hub",
+        "downloadDir": "",
+        "platform": ""
+      }
+    ],
+    "modelPaths": [],
+    "platform": "windows",
+    "defaultServer": ""
+  },
+  "serveState": null
+}

@@ -1,0 +1,47 @@
+{
+  "admin:272f6ac6530a571c754554d5eabd6eb9c2023312db5eab3bd6d3bb058b3087f6": {
+    "id": "7a5807455a114cb3908474c6888a7b5e.png",
+    "path": "C:\\Users\\brand\\Downloads\\Odessy\\odysseus/data\\uploads\\2026\\06\\03\\7a5807455a114cb3908474c6888a7b5e.png",
+    "mime": "image/png",
+    "size": 4866,
+    "name": "Screenshot_1.png",
+    "hash": "272f6ac6530a571c754554d5eabd6eb9c2023312db5eab3bd6d3bb058b3087f6",
+    "original_name": "Screenshot (1).png",
+    "uploaded_at": "2026-06-03T01:38:15.142268",
+    "last_accessed": "2026-06-03T01:38:15.142313",
+    "client_ip": "127.0.0.1",
+    "owner": "admin",
+    "width": 1200,
+    "height": 675
+  },
+  "admin:36b84893e0bf660e5cd65a9f1cc1face20d48613f2e75fe6ac33330af2c1939d": {
+    "id": "c9f48db1a5a841869e675ea97fb6f8e4.png",
+    "path": "C:\\Users\\brand\\Downloads\\Odessy\\odysseus/data\\uploads\\2026\\06\\03\\c9f48db1a5a841869e675ea97fb6f8e4.png",
+    "mime": "image/png",
+    "size": 68557,
+    "name": "drawing.png",
+    "hash": "36b84893e0bf660e5cd65a9f1cc1face20d48613f2e75fe6ac33330af2c1939d",
+    "original_name": "drawing.png",
+    "uploaded_at": "2026-06-03T01:38:51.188885",
+    "last_accessed": "2026-06-03T01:38:51.188900",
+    "client_ip": "127.0.0.1",
+    "owner": "admin",
+    "width": 900,
+    "height": 480
+  },
+  "admin:31d07c66c0d0cd0924ed81511f07879832880db588a240f527cb728085592d48": {
+    "id": "3d0cc3e1166e409aaa0665ff2fc82dee.png",
+    "path": "C:\\Users\\brand\\Downloads\\Odessy\\odysseus/data\\uploads\\2026\\06\\05\\3d0cc3e1166e409aaa0665ff2fc82dee.png",
+    "mime": "image/png",
+    "size": 70535,
+    "name": "drawing.png",
+    "hash": "31d07c66c0d0cd0924ed81511f07879832880db588a240f527cb728085592d48",
+    "original_name": "drawing.png",
+    "uploaded_at": "2026-06-05T15:59:54.573875",
+    "last_accessed": "2026-06-05T15:59:54.573881",
+    "client_ip": "127.0.0.1",
+    "owner": "admin",
+    "width": 900,
+    "height": 480
+  }
+}

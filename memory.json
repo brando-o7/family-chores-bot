@@ -1,0 +1,204 @@
+[
+  {
+    "id": "2643b416-320a-413d-96c7-0b9dd36a3e17",
+    "text": "aged 19",
+    "timestamp": 1780799036,
+    "source": "user",
+    "category": "fact",
+    "uses": 0,
+    "owner": "admin"
+  },
+  {
+    "id": "84deb113-1cf8-4311-a527-2764bc6874f6",
+    "text": "male",
+    "timestamp": 1780509574,
+    "source": "user",
+    "category": "fact",
+    "uses": 1,
+    "owner": "admin"
+  },
+  {
+    "id": "74b11a45-67d2-4d8c-8489-a7b8e6a85a9c",
+    "text": "Name: Brandon",
+    "timestamp": 1780677471,
+    "source": "user",
+    "category": "fact",
+    "uses": 5,
+    "owner": "admin"
+  },
+  {
+    "id": "b81010c9-c7bd-48b3-80c3-eea84d9abdbf",
+    "text": "Location: Sligo, Ireland",
+    "timestamp": 1780677476,
+    "source": "user",
+    "category": "fact",
+    "uses": 7,
+    "owner": "admin"
+  },
+  {
+    "id": "40a830b9-bfb1-47d2-b5f4-5b37e478e3da",
+    "text": "Education: ATU Sligo, Pharmaceutical Science with Drug Development (scholarship from AbbVie)",
+    "timestamp": 1780677480,
+    "source": "user",
+    "category": "fact",
+    "uses": 7,
+    "owner": "admin"
+  },
+  {
+    "id": "f41101c7-6f0b-4d05-b22d-7da7787c8f71",
+    "text": "Hobbies: Kickboxing, health/fitness, guitar",
+    "timestamp": 1780677485,
+    "source": "user",
+    "category": "fact",
+    "uses": 7,
+    "owner": "admin"
+  },
+  {
+    "id": "2c79b4dd-bc69-4665-b372-51463cf4c59c",
+    "text": "Coding experience: None — never coded",
+    "timestamp": 1780677490,
+    "source": "user",
+    "category": "fact",
+    "uses": 2,
+    "owner": "admin"
+  },
+  {
+    "id": "94299afc-097c-47a2-ace0-14510adf71e4",
+    "text": "Answer style: Mix of concise for quick Qs, deep talks when wanted; prefers bullet points & numbers; professional, no emojis; no compliments, get straight to the point",
+    "timestamp": 1780677497,
+    "source": "user",
+    "category": "preference",
+    "uses": 8,
+    "owner": "admin"
+  },
+  {
+    "id": "a8b1927f-51a9-4cc4-93c6-967e147af8c6",
+    "text": "Current situation: Summer break — focusing on new skills and health",
+    "timestamp": 1780677516,
+    "source": "user",
+    "category": "fact",
+    "uses": 13,
+    "owner": "admin"
+  },
+  {
+    "id": "09d02d37-c44a-4485-a9d0-e4e05606a3c1",
+    "text": "Goals/blockers: Wants to get driver's licence; struggles with YouTube addiction",
+    "timestamp": 1780677523,
+    "source": "user",
+    "category": "fact",
+    "uses": 2,
+    "owner": "admin"
+  },
+  {
+    "id": "b72593b2-b0cb-4925-9281-4b7be90e0d0f",
+    "text": "User prefers when things are backed by scientific studies",
+    "timestamp": 1780704003,
+    "source": "auto",
+    "category": "preference",
+    "uses": 13,
+    "owner": "admin",
+    "session_id": "deepseek-v4-flash 00:10:24"
+  },
+  {
+    "id": "2675be2b-3eae-43d3-8727-369e6c89611c",
+    "text": "User is a college student returning in September.",
+    "timestamp": 1780883212,
+    "source": "auto",
+    "category": "identity",
+    "uses": 18,
+    "owner": "admin",
+    "pinned": false,
+    "session_id": "deepseek-v4-flash 02:28:16"
+  },
+  {
+    "id": "33b11a25-fec2-4010-b5f9-d42da51eabf6",
+    "text": "The user aims to improve combo length, knockout setup, and rhythm.",
+    "timestamp": 1780989564,
+    "source": "auto",
+    "category": "project",
+    "uses": 1,
+    "owner": "admin",
+    "session_id": "Deep Research Mode Benefits"
+  },
+  {
+    "id": "901fd947-4851-4e41-ac65-d81dc22522eb",
+    "text": "User is interested in getting a job at a cinema.",
+    "timestamp": 1781708778,
+    "source": "auto",
+    "category": "project",
+    "uses": 1,
+    "owner": "admin",
+    "session_id": "Cinema Job Advice Needed"
+  },
+  {
+    "id": "c91559bc-6429-44f5-b8f2-d24bf324a694",
+    "text": "User prefers quiet jobs with coworkers of similar age.",
+    "timestamp": 1781708778,
+    "source": "auto",
+    "category": "preference",
+    "uses": 1,
+    "owner": "admin",
+    "session_id": "Cinema Job Advice Needed"
+  },
+  {
+    "id": "81446c7f-710f-42cc-906d-8129214853f6",
+    "text": "User plays guitar at an intermediate level.",
+    "timestamp": 1781737768,
+    "source": "auto",
+    "category": "identity",
+    "uses": 29,
+    "owner": "admin",
+    "pinned": true,
+    "session_id": "Learning Songwriting with Guitar"
+  },
+  {
+    "id": "a16b01db-a844-4436-9895-04d3d7124864",
+    "text": "User wants to learn songwriting as a hobby.",
+    "timestamp": 1781737768,
+    "source": "auto",
+    "category": "project",
+    "uses": 1,
+    "owner": "admin",
+    "session_id": "Learning Songwriting with Guitar"
+  },
+  {
+    "id": "3d5f7409-c0b2-466b-8ad9-db3085ea776e",
+    "text": "User practices kickboxing and had a fight.",
+    "timestamp": 1782327556,
+    "source": "auto",
+    "category": "fact",
+    "uses": 0,
+    "owner": "admin",
+    "session_id": "First Semester Encounter Analysis"
+  },
+  {
+    "id": "99a3f7b3-b402-467e-a687-62feb658f1eb",
+    "text": "Creating a weekly chore rotation system for family using Telegram.",
+    "timestamp": 1782331569,
+    "source": "auto",
+    "category": "project",
+    "uses": 5,
+    "owner": "admin",
+    "session_id": "Family Chore Rotation Bot"
+  },
+  {
+    "id": "ea68662b-8a42-4f3a-8b38-363a5283ff21",
+    "text": "User runs a local chore Discord bot.",
+    "timestamp": 1782401033,
+    "source": "auto",
+    "category": "project",
+    "uses": 1,
+    "owner": "admin",
+    "session_id": "Family Chore Rotation Bot"
+  },
+  {
+    "id": "5fcbbbd3-6c1d-449f-8899-34e84a1ddfb3",
+    "text": "User wants the bot to run 24/7.",
+    "timestamp": 1782401033,
+    "source": "auto",
+    "category": "goal",
+    "uses": 1,
+    "owner": "admin",
+    "session_id": "Family Chore Rotation Bot"
+  }
+]

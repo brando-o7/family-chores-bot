@@ -1,0 +1,18 @@
+{
+  "_users": {
+    "admin": {
+      "theme": {
+        "name": "paper",
+        "colors": {
+          "bg": "#faf8f5",
+          "fg": "#3b3836",
+          "panel": "#ffffff",
+          "border": "#d5d0c8",
+          "red": "#c5ac4a"
+        },
+        "bgPattern": "dots"
+      },
+      "tasks_opened": true
+    }
+  }
+}

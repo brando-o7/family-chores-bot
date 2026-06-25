@@ -217,4 +217,8 @@ async def async_main():
         await app.shutdown()
 
 if __name__ == "__main__":
-    asyncio.run(async_main())
+    try:
+        asyncio.run(async_main())
+    except Exception as e:
+        logging.getLogger(__name__).exception("Bot crashed: %s", e)
+        raise

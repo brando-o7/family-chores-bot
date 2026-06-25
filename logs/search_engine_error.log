@@ -1,0 +1,119 @@
+2026-06-08 11:47:20,209 WARNING search_engine_error HTTP 403 fetching https://apkpure.com/odysseus-gps-truck-navigation/lt.eurospektras.odysseus: Client error '403 Forbidden' for url 'https://apkpure.com/odysseus-gps-truck-navigation/lt.eurospektras.odysseus'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-08 19:23:39,501 WARNING search_engine_error HTTP 403 fetching https://www.academia.edu/65506532/In_the_Buddhas_words_an_anthology_of_discourses_from_the_P%C4%81li_canon: Client error '403 Forbidden' for url 'https://www.academia.edu/65506532/In_the_Buddhas_words_an_anthology_of_discourses_from_the_P%C4%81li_canon'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-08 19:23:47,527 WARNING search_engine_error HTTP 403 fetching https://en.wikisource.org/wiki/Meditations_on_First_Philosophy: Client error '403 Forbidden' for url 'https://en.wikisource.org/wiki/Meditations_on_First_Philosophy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-08 19:23:56,293 WARNING search_engine_error HTTP 403 fetching https://en.wikisource.org/wiki/The_Discourses_of_Epictetus;_with_the_Encheiridion_and_Fragments: Client error '403 Forbidden' for url 'https://en.wikisource.org/wiki/The_Discourses_of_Epictetus;_with_the_Encheiridion_and_Fragments'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-08 19:24:02,383 WARNING search_engine_error HTTP 403 fetching https://commons.wikimedia.org/wiki/File:The_Republic_of_Plato_(Wells,_1887).pdf: Client error '403 Forbidden' for url 'https://commons.wikimedia.org/wiki/File:The_Republic_of_Plato_(Wells,_1887).pdf'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-08 19:24:12,542 WARNING search_engine_error HTTP 403 fetching https://en.wikisource.org/wiki/Critique_of_Pure_Reason: Client error '403 Forbidden' for url 'https://en.wikisource.org/wiki/Critique_of_Pure_Reason'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-08 19:24:12,670 ERROR search_engine_error NetworkError fetching https://files.libertyfund.org/files/1442/Kant_0330.pdf (attempt 0): [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)
+2026-06-08 19:24:27,467 WARNING search_engine_error HTTP 403 fetching https://en.wikisource.org/wiki/Don_Quixote: Client error '403 Forbidden' for url 'https://en.wikisource.org/wiki/Don_Quixote'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-08 19:24:32,430 WARNING search_engine_error HTTP 403 fetching https://commons.wikimedia.org/wiki/File:The_Iliad_of_Homer_(IA_iliad00ofhomerhomerich).pdf: Client error '403 Forbidden' for url 'https://commons.wikimedia.org/wiki/File:The_Iliad_of_Homer_(IA_iliad00ofhomerhomerich).pdf'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-08 19:25:23,880 WARNING search_engine_error HTTP 403 fetching https://www.academia.edu/65506532/In_the_Buddhas_words_an_anthology_of_discourses_from_the_P%C4%81li_canon: Client error '403 Forbidden' for url 'https://www.academia.edu/65506532/In_the_Buddhas_words_an_anthology_of_discourses_from_the_P%C4%81li_canon'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-08 19:25:24,360 ERROR search_engine_error NetworkError fetching https://audiobuddha.org/wp-content/uploads/2021/07/In-the-Buddhas-Words-Bhikkhu-Bodhi.pdf (attempt 0): [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)
+2026-06-08 19:30:58,503 ERROR search_engine_error Rate limit hit for https://archive.ph/pqgyd (attempt 0)
+2026-06-08 19:30:59,900 WARNING search_engine_error HTTP 404 fetching https://ecatest.cdnetworks.com/gutenberg-proxy/ebooks/6130: Client error '404 Not Found' for url 'https://ecatest.cdnetworks.com/gutenberg-proxy/ebooks/6130'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-09 08:24:49,973 ERROR search_engine_error NetworkError fetching https://thaiboxinghk.com/business/footwork-and-balance-muay-thai-s-hidden-defense/ (attempt 0): The read operation timed out
+2026-06-09 08:24:59,065 ERROR search_engine_error NetworkError fetching https://expertfightingtips.com/en/lomachenko-best-boxing-combinations/ (attempt 0): Server disconnected without sending a response.
+2026-06-09 18:00:16,516 ERROR search_engine_error NetworkError fetching http://127.0.0.1:7000/ (attempt 0): Blocked private/internal URL
+2026-06-11 19:52:32,847 WARNING search_engine_error HTTP 403 fetching https://www.abbvie.ie/who-we-are/abbvie-in-ireland.html: Client error '403 Forbidden' for url 'https://www.abbvie.ie/who-we-are/abbvie-in-ireland.html'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-11 19:52:42,521 WARNING search_engine_error HTTP 403 fetching https://ie.indeed.com/Abbvie-jobs-in-Sligo: Client error '403 Forbidden' for url 'https://ie.indeed.com/Abbvie-jobs-in-Sligo'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-11 19:52:45,489 WARNING search_engine_error HTTP 403 fetching https://www.idaireland.com/success-stories/abbvie: Client error '403 Forbidden' for url 'https://www.idaireland.com/success-stories/abbvie'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-11 19:52:54,421 WARNING search_engine_error HTTP 403 fetching https://www.idaireland.com/latest-news/press-release/ida-ireland-launches-medtech-whitepaper: Client error '403 Forbidden' for url 'https://www.idaireland.com/latest-news/press-release/ida-ireland-launches-medtech-whitepaper'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-11 19:53:52,302 WARNING search_engine_error HTTP 403 fetching https://www.idaireland.com/latest-news/insights/the-future-of-biopharma-in-ireland: Client error '403 Forbidden' for url 'https://www.idaireland.com/latest-news/insights/the-future-of-biopharma-in-ireland'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-11 19:53:52,373 WARNING search_engine_error HTTP 403 fetching https://www.madein.ie/content/news/ida-ireland-publishes-whitepaper-on-biopharma-growth-and-innovation: Client error '403 Forbidden' for url 'https://www.madein.ie/content/news/ida-ireland-publishes-whitepaper-on-biopharma-growth-and-innovation'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-11 19:53:59,698 WARNING search_engine_error HTTP 406 fetching https://www.industrial-production-worldwide.com/white-paper/white-paper-biopharmaceutical-production-ireland-technological-trends-and-location-factors: Client error '406 Not Acceptable' for url 'https://www.industrial-production-worldwide.com/white-paper/white-paper-biopharmaceutical-production-ireland-technological-trends-and-location-factors'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/406
+2026-06-11 19:54:58,523 ERROR search_engine_error NetworkError fetching https://chanellepharma.com/careers/ (attempt 0): Server disconnected without sending a response.
+2026-06-11 19:54:59,309 WARNING search_engine_error HTTP 404 fetching https://www.icejobs.ie/job/688986-chanelle-pharma-production-operative-rotating-shift-ireland-galway/: Client error '404 Not Found' for url 'https://www.icejobs.ie/job/688986-chanelle-pharma-production-operative-rotating-shift-ireland-galway/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-11 19:54:59,800 WARNING search_engine_error HTTP 403 fetching https://ie.indeed.com/q-chanelle-pharma-l-loughrea,-county-galway-jobs.html: Client error '403 Forbidden' for url 'https://ie.indeed.com/q-chanelle-pharma-l-loughrea,-county-galway-jobs.html'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-11 19:55:03,466 WARNING search_engine_error HTTP 403 fetching https://www.connachttribune.ie/chanelle-pharma-announces-major-new-recruitment-partnership-with-ice-group: Client error '403 Forbidden' for url 'https://www.connachttribune.ie/chanelle-pharma-announces-major-new-recruitment-partnership-with-ice-group'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-11 19:55:04,122 ERROR search_engine_error NetworkError fetching https://chanellepharma.com/current-roles/ (attempt 0): Server disconnected without sending a response.
+2026-06-11 19:55:53,726 WARNING search_engine_error HTTP 403 fetching https://www.fiercepharma.com/manufacturing/biomarin-debuts-eu38m-expansion-its-irish-manufacturing-operations: Client error '403 Forbidden' for url 'https://www.fiercepharma.com/manufacturing/biomarin-debuts-eu38m-expansion-its-irish-manufacturing-operations'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-11 19:56:59,116 WARNING search_engine_error HTTP 403 fetching https://www.idaireland.com/latest-news/press-release/boston-scientific-announces-%E2%82%AC100m-investment-in-galway-campus: Client error '403 Forbidden' for url 'https://www.idaireland.com/latest-news/press-release/boston-scientific-announces-%E2%82%AC100m-investment-in-galway-campus'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-16 00:51:58,551 WARNING search_engine_error HTTP 406 fetching https://www.newsweek.com/entertainment/tv/netflix-loses-acclaimed-series-11316872: Client error '406 Not Acceptable' for url 'https://www.newsweek.com/entertainment/tv/netflix-loses-acclaimed-series-11316872'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/406
+2026-06-16 00:51:59,200 WARNING search_engine_error HTTP 404 fetching https://www.netflix.com/title/80045933: Client error '404 Not Found' for url 'https://www.netflix.com/title/80045933'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-17 16:08:40,653 WARNING search_engine_error HTTP 403 fetching https://ie.jooble.org/jobs-cinema: Client error '403 Forbidden' for url 'https://ie.jooble.org/jobs-cinema'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:08:40,663 WARNING search_engine_error HTTP 403 fetching https://ie.jooble.org/jobs-cinema/Ireland: Client error '403 Forbidden' for url 'https://ie.jooble.org/jobs-cinema/Ireland'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:08:40,674 WARNING search_engine_error HTTP 403 fetching https://ie.indeed.com/cinema-jobs-in-Ireland: Client error '403 Forbidden' for url 'https://ie.indeed.com/cinema-jobs-in-Ireland'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:08:40,677 WARNING search_engine_error HTTP 403 fetching https://ie.indeed.com/q-ireland-cinema-jobs.html: Client error '403 Forbidden' for url 'https://ie.indeed.com/q-ireland-cinema-jobs.html'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:08:46,733 WARNING search_engine_error HTTP 403 fetching https://ie.jooble.org/jobs-library-assistant/Ireland: Client error '403 Forbidden' for url 'https://ie.jooble.org/jobs-library-assistant/Ireland'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:08:46,751 WARNING search_engine_error HTTP 403 fetching https://ie.jooble.org/jobs-part-time-library/County-Sligo: Client error '403 Forbidden' for url 'https://ie.jooble.org/jobs-part-time-library/County-Sligo'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:08:46,754 WARNING search_engine_error HTTP 403 fetching https://ie.indeed.com/q-library,-assistant-l-sligo,-county-sligo-jobs.html?vjk=82ee3055c9965f4b: Client error '403 Forbidden' for url 'https://ie.indeed.com/q-library,-assistant-l-sligo,-county-sligo-jobs.html?vjk=82ee3055c9965f4b'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:08:46,759 WARNING search_engine_error HTTP 403 fetching https://ie.indeed.com/l-sligo,-county-sligo-jobs.html?vjk=3a7fc7a7c7a5b24d: Client error '403 Forbidden' for url 'https://ie.indeed.com/l-sligo,-county-sligo-jobs.html?vjk=3a7fc7a7c7a5b24d'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:08:51,047 WARNING search_engine_error HTTP 403 fetching https://ie.indeed.com/Hotel-jobs-in-Sligo: Client error '403 Forbidden' for url 'https://ie.indeed.com/Hotel-jobs-in-Sligo'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:08:53,799 WARNING search_engine_error HTTP 403 fetching https://ie.indeed.com/q-sligo-hotels-jobs.html?vjk=52e787cfff4d1fa6: Client error '403 Forbidden' for url 'https://ie.indeed.com/q-sligo-hotels-jobs.html?vjk=52e787cfff4d1fa6'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:08:57,230 WARNING search_engine_error HTTP 403 fetching https://ie.indeed.com/Retail-jobs-in-Sligo: Client error '403 Forbidden' for url 'https://ie.indeed.com/Retail-jobs-in-Sligo'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:08:57,243 WARNING search_engine_error HTTP 403 fetching https://ie.jooble.org/jobs-book-shop/County-Sligo: Client error '403 Forbidden' for url 'https://ie.jooble.org/jobs-book-shop/County-Sligo'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:08:57,252 WARNING search_engine_error HTTP 403 fetching https://ie.indeed.com/Retail-jobs-in-County-Sligo: Client error '403 Forbidden' for url 'https://ie.indeed.com/Retail-jobs-in-County-Sligo'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:08:57,262 WARNING search_engine_error HTTP 403 fetching https://ie.jooble.org/jobs-book-shop/Sligo%2C-Co.-Sligo: Client error '403 Forbidden' for url 'https://ie.jooble.org/jobs-book-shop/Sligo%2C-Co.-Sligo'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:09:06,400 WARNING search_engine_error HTTP 403 fetching https://ie.jooble.org/jobs/Sligo%2C-Co.-Sligo: Client error '403 Forbidden' for url 'https://ie.jooble.org/jobs/Sligo%2C-Co.-Sligo'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:09:06,424 WARNING search_engine_error HTTP 403 fetching https://ie.jooble.org/jobs-part-time/Sligo%2C-Co.-Sligo: Client error '403 Forbidden' for url 'https://ie.jooble.org/jobs-part-time/Sligo%2C-Co.-Sligo'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:09:06,429 WARNING search_engine_error HTTP 403 fetching https://ie.indeed.com/q-part-time-jobs-near-me-l-sligo,-county-sligo-jobs.html: Client error '403 Forbidden' for url 'https://ie.indeed.com/q-part-time-jobs-near-me-l-sligo,-county-sligo-jobs.html'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:09:07,698 WARNING search_engine_error HTTP 403 fetching https://ie.indeed.com/l-sligo-jobs.html: Client error '403 Forbidden' for url 'https://ie.indeed.com/l-sligo-jobs.html'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:09:10,974 WARNING search_engine_error HTTP 403 fetching https://ie.indeed.com/Museum-Ireland-jobs: Client error '403 Forbidden' for url 'https://ie.indeed.com/Museum-Ireland-jobs'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:09:15,940 WARNING search_engine_error HTTP 403 fetching https://ie.indeed.com/viewjob?jk=0a4f548f76145e6d: Client error '403 Forbidden' for url 'https://ie.indeed.com/viewjob?jk=0a4f548f76145e6d'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:09:16,019 WARNING search_engine_error HTTP 403 fetching https://www.glassdoor.ie/Job/sligo-part-time-receptionist-jobs-SRCH_IL.0,5_IC4323787_KO6,28.htm: Client error '403 Forbidden' for url 'https://www.glassdoor.ie/Job/sligo-part-time-receptionist-jobs-SRCH_IL.0,5_IC4323787_KO6,28.htm'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:09:16,021 WARNING search_engine_error HTTP 403 fetching https://www.glassdoor.ie/Job/sligo-part-time-jobs-SRCH_IL.0,5_IC4323787_KO6,15.htm: Client error '403 Forbidden' for url 'https://www.glassdoor.ie/Job/sligo-part-time-jobs-SRCH_IL.0,5_IC4323787_KO6,15.htm'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-17 16:09:17,073 WARNING search_engine_error HTTP 403 fetching https://ie.indeed.com/q-administration,-reception-l-sligo,-county-sligo-jobs.html: Client error '403 Forbidden' for url 'https://ie.indeed.com/q-administration,-reception-l-sligo,-county-sligo-jobs.html'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-24 20:58:34,016 WARNING search_engine_error HTTP 403 fetching https://www.cantechletter.com/2024/11/how-to-automate-reminders-for-household-chores-in-whatsapp/: Client error '403 Forbidden' for url 'https://www.cantechletter.com/2024/11/how-to-automate-reminders-for-household-chores-in-whatsapp/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-24 20:58:34,206 WARNING search_engine_error HTTP 404 fetching https://github.com/jabelk/family-assistant: Client error '404 Not Found' for url 'https://github.com/jabelk/family-assistant'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-24 20:58:41,811 WARNING search_engine_error HTTP 404 fetching https://github.com/jabelk/family-assistant: Client error '404 Not Found' for url 'https://github.com/jabelk/family-assistant'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-24 20:58:43,799 WARNING search_engine_error HTTP 404 fetching https://github.com/jabelk/family-assistant: Client error '404 Not Found' for url 'https://github.com/jabelk/family-assistant'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-06-24 20:58:54,411 WARNING search_engine_error HTTP 400 fetching https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started/: Client error '400 Bad Request' for url 'https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-06-24 20:58:54,420 WARNING search_engine_error HTTP 400 fetching https://developers.facebook.com/documentation/business-messaging/whatsapp/overview/: Client error '400 Bad Request' for url 'https://developers.facebook.com/documentation/business-messaging/whatsapp/overview/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400
+2026-06-24 20:58:54,522 ERROR search_engine_error NetworkError fetching https://sanuker.com/whatsapp-groups-api-en/ (attempt 0): Server disconnected without sending a response.
+2026-06-24 21:05:16,915 WARNING search_engine_error HTTP 403 fetching https://medium.com/@Domolberto/the-chores-blockchain-build-a-telegram-bot-to-interact-with-a-chores-blockchain-with-python-1-2-1acdfc5b4933: Client error '403 Forbidden' for url 'https://medium.com/@Domolberto/the-chores-blockchain-build-a-telegram-bot-to-interact-with-a-chores-blockchain-with-python-1-2-1acdfc5b4933'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-25 16:23:39,768 WARNING search_engine_error HTTP 403 fetching https://cybernews.com/best-web-hosting/best-openclaw-hosting/: Client error '403 Forbidden' for url 'https://cybernews.com/best-web-hosting/best-openclaw-hosting/'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403

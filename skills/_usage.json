@@ -1,0 +1,54 @@
+{
+  "admin::add-task-to-to-do-list-in-notes": {
+    "uses": 0,
+    "last_used": null,
+    "necessity": {
+      "necessary": false,
+      "redundant_with": [],
+      "reason": "The procedure is trivial and generic; any capable assistant can add a task to a to-do list without a saved procedure."
+    },
+    "audit_verdict": "skipped",
+    "audit_by_teacher": false,
+    "audit_worker_model": "deepseek-v4-flash",
+    "audited_at": 1781029340.0955534
+  },
+  "admin::compare-jysk-chairs-with-discount": {
+    "uses": 0,
+    "last_used": null,
+    "necessity": {
+      "necessary": false,
+      "redundant_with": [],
+      "reason": "The task of scraping product pages, applying a discount, and presenting a table is straightforward and can be handled by a capable assistant without a saved procedure."
+    },
+    "audit_verdict": "skipped",
+    "audit_by_teacher": false,
+    "audit_worker_model": "deepseek-v4-flash",
+    "audited_at": 1781029346.8494494
+  },
+  "admin::create-checklist-notes-in-notes-system": {
+    "uses": 0,
+    "last_used": null,
+    "necessity": {
+      "necessary": false,
+      "redundant_with": [],
+      "reason": "Creating checklist notes is a generic task that can be handled by adding tasks to an existing to-do list, and the procedure is too simple to justify a separate skill."
+    },
+    "audit_verdict": "skipped",
+    "audit_by_teacher": false,
+    "audit_worker_model": "deepseek-v4-flash",
+    "audited_at": 1781029355.3652937
+  },
+  "admin::expose-local-web-server-to-phone-on-same-network": {
+    "uses": 1,
+    "last_used": 1781029388,
+    "necessity": {
+      "necessary": true,
+      "redundant_with": [],
+      "reason": "This skill captures a specific, non-trivial procedure for exposing a local web server to other devices on the same network, which is not duplicated by any other skill."
+    },
+    "audit_verdict": "inconclusive",
+    "audit_by_teacher": false,
+    "audit_worker_model": "deepseek-v4-flash",
+    "audited_at": 1781029411.3582203
+  }
+}
