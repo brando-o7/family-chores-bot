@@ -1,0 +1,6 @@
+chores_state.json
+__pycache__/
+*.pyc
+.env
+bot_output.log
+chores_bot.log
